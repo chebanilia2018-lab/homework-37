@@ -1,25 +1,25 @@
 {
   "compilerOptions": {
-    // Модульная система
+   
     "module": "ESNext",
     "target": "ES2017", 
 
-    // Подключаем современные библиотеки JS
+   
     "lib": ["ES2017", "DOM"],
 
-    // Строгая проверка типов
+    
     "strict": true,
     "noUncheckedIndexedAccess": true,
     "exactOptionalPropertyTypes": true,
 
-    // Модули и JSX
+    
     "jsx": "react-jsx",
     "isolatedModules": true,
     "verbatimModuleSyntax": true,
     "moduleDetection": "force",
     "esModuleInterop": true,
 
-    // Вывод файлов
+   
     "sourceMap": true,
     "declaration": true,
     "declarationMap": true,
@@ -30,4 +30,4 @@
     "phoneBase/**/*.ts",
     "movies/**/*.ts"
   ]
-}
+} 
