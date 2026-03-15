@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Movie Finder</title>
+</head>
+<body>
+
+<div class="container">
+
+  <h1>Movie Finder</h1>
+
+  <input
+    type="text"
+    id="searchField"
+    placeholder="Type movie name..."
+  >
+
+  <p id="message">Enter at least 3 characters</p>
+
+  <div id="loader" class="hidden"></div>
+
+  <p id="errorText" class="error hidden"></p>
+
+  <div id="movies"></div>
+
+</div>
+
+<!-- Подключаем скомпилированный JS -->
+<script type="module" src="./movieSearch.js"></script>
+
+</body>
+</html>
